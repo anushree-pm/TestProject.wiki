@@ -14,6 +14,6 @@
 4. Download captable and get the path of it naviagte to data-load-tool on client packages folder
 5. Change the path in development.json file of data-load-tool to the captable path you want to import
 6. Then run yarn start in terminal
-7. Viola!! captable is imported successfully!
+7. Viola!! Event store is restored and captable is imported successfully!
    
    
