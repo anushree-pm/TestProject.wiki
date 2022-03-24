@@ -3,13 +3,13 @@
 1. Download the clear_data.sh file and run it
    
    `bash clear_data.sh`
+   The Event Store will be cleared.
 2. Navigate to the src directory of server in qmap-workspace and run IDP and WebAPI manually
 
    * Navigate to IDP and run
      `dotnet run /seed`
    * Navigate to WebAPI and run
-      `dotnet run /setup`
-    The Event Store will be cleared.
+      `dotnet run /setup` 
 3. Check out to master and restart the services on both server and client-side.
 4.  The services will be up and running now we need to import captable
 5. Download captable and get the path of it.
