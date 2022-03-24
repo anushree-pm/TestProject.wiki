@@ -3,6 +3,7 @@
 1. Download the clear_data.sh file and run it
    
    `bash clear_data.sh`
+
    The Event Store will be cleared.
 2. Navigate to the src directory of server in qmap-workspace and run IDP and WebAPI manually
 
