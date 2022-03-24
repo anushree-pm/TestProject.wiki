@@ -11,9 +11,10 @@
       `dotnet run /setup`
     The Event Store will be cleared.
 3. Check out to master and restart the services on both server and client-side.
-4. Download captable and get the path of it i
-5. Change the path in the development.json file of data-load-tool to the captable path you want to import.
-6. In the terminal navigate to data-load-tool on client packages folder then run yarn start in the terminal
-7. Viola!! The event store is restored and captable is imported successfully!
+4.  The services will be up and running now we need to import captable
+5. Download captable and get the path of it.
+6. Change the path in the development.json file of data-load-tool to the captable path you want to import.
+7. In the terminal navigate to data-load-tool on client packages folder then run yarn start in the terminal
+8. Viola!! The event store is restored and captable is imported successfully!
    
    
